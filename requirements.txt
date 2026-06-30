@@ -1,0 +1,18 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+websockets==14.1
+numpy>=1.26.0
+torch>=2.1.0
+torchaudio>=2.1.0
+faster-whisper>=1.1.0
+transformers>=4.40.0
+qwen-asr==0.0.6
+accelerate>=0.30.0
+speechbrain>=1.0.0
+soundfile>=0.12.0
+# NeMo LangID backends (nemo-langid-titanet, nemo-langid-matchboxnet)
+nemo_toolkit[asr]>=2.0.0
+# Vaani-LID_v0 (trust_remote_code)
+pytorch_metric_learning>=2.0.0
+# Voxlect / Code-Switched LoRA Whisper LID
+loralib>=0.1.2

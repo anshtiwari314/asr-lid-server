@@ -1,0 +1,14 @@
+https://
+holidayz.makemytrip.com/holidays/india/
+search?
+fromSearchWidget=true
+&searchDep=Goa
+&dest=Goa
+&destValue=Goa
+&depCity=New%20Delhi
+&initd=searchwidget_landing_Goa_notheme
+&dateSearched=08%2F07%2F2026
+&glp=true
+&pdo=true
+&rooms=2%2C0%2C0%2C0%2C%2C%2C
+&affiliate=MMT##page_header
